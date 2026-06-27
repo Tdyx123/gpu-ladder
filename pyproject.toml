@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gpu-ladder"
+version = "0.1.0"
+description = "CPU, OpenMP, and Numba-CUDA examples for learning GPU acceleration."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy<=2.2",
+    "numba",
+    "numba-cuda",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "mypy",
+    "pandas",
+    "matplotlib",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/gpulab"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python", "."]
+markers = [
+    "cuda: requires a working CUDA driver and Numba-CUDA runtime",
+]

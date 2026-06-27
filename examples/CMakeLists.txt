@@ -1,0 +1,6 @@
+add_subdirectory(e01_vector_add/cpp)
+add_subdirectory(e02_reduction/cpp)
+add_subdirectory(e03_matrix_transpose/cpp)
+add_subdirectory(e05_stencil_2d/cpp)
+add_subdirectory(e07_prefix_sum/cpp)
+add_subdirectory(e08_stream_pipeline/cpp)

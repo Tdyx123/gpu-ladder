@@ -1,0 +1,11 @@
+build/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+results/raw/*.json
+results/reports/*.md
+!results/raw/.gitkeep
+!results/reports/.gitkeep

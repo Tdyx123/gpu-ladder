@@ -1,0 +1,17 @@
+[case]
+name = "stencil_2d"
+dtype = "float32"
+atol = 1.0e-6
+rtol = 1.0e-5
+
+[benchmark]
+sizes = [1024, 1048576, 16777216]
+warmup = 5
+repeat = 20
+
+[cpu]
+openmp_threads = [1, 2, 4, 8]
+
+[gpu]
+threads_per_block = [64, 128, 256]
+variants = ["v0_naive", "v1_shared_tile"]

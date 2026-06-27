@@ -1,0 +1,10 @@
+[benchmark]
+sizes = [16777216, 67108864]
+warmup = 3
+repeat = 10
+
+[cpu]
+openmp_threads = [8, 16]
+
+[gpu]
+threads_per_block = [128, 256]
